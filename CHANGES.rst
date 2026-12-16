@@ -1,7 +1,7 @@
 Products.MeetingLiege Changelog
 ===============================
 
-4.2.18 (unreleased)
+4.2.18 (2026-12-16)
 -------------------
 
 - Added parameter `decision_css_class="mltdecision"` to

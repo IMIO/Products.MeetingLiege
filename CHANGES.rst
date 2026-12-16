@@ -1,6 +1,12 @@
 Products.MeetingLiege Changelog
 ===============================
 
+4.2.19 (unreleased)
+-------------------
+
+- Nothing changed yet.
+
+
 4.2.18 (2026-12-16)
 -------------------
 

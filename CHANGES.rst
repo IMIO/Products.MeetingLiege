@@ -11,6 +11,9 @@ Products.MeetingLiege Changelog
   and this can be managed in the rendered document to make sure the decision
   is not split on several pages.
   [gbastien]
+- Re-sync `meetingitem_view.pt` with `Products.PloneMeeting`, hide meeting
+  related informations when using `no_meeting` workflow adaptation.
+  [gbastien]
 
 4.2.17 (2026-06-24)
 -------------------
